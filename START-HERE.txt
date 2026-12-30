@@ -1,0 +1,23 @@
+SHAKTHI M - STUDIO PORTFOLIO
+
+PLAIN WEBSITE (HTML, CSS, JavaScript)
+1. Open the folder "html-css-javascript".
+2. Double-click index.html.
+
+  index.html          the words and sections
+  css/studio.css      colours, fonts and layout
+  js/motion.js        every interaction (the SPEED list at the top changes how fast things move)
+  case-studies/       the ARM and Heaven pages (their words are in js/arm-data.js and js/heaven-data.js)
+  assets/             your pictures and CV
+
+REACT VERSION (needs Node.js)
+1. Open the folder "react" in VS Code and open a terminal there.
+2. Run:  npm install
+3. Run:  npm run dev
+4. Open the address it shows.
+
+  src/data.js              all the words and picture names on the home page
+  src/components/Home.jsx  the sections
+  src/studio.css           colours, fonts and layout
+  src/motion.js            every interaction
+  public/assets/           your pictures and CV
