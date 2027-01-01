@@ -31,7 +31,7 @@ export const hero = {
   ],
   greeting: "Hi, I'm Shakthi",
   tools: ["Figma", "FigJam", "Claude", "Framer", "React"],
-  text: "I'm Shakthi, a UX/UI Developer with an experience designing web & mobile applications and digital products. I turn complex requirements into simple, easy-to-use experiences.",
+  text: "I'm Shakthi, a UX/UI Developer with experience designing web & mobile applications and digital products. I turn complex requirements into simple, easy-to-use experiences.",
 };
 
 // The moving wall of screens: two rows that travel in opposite directions, eight screens from each project.
@@ -71,7 +71,7 @@ export const intro = {
 
 export const process = {
   label: "My process",
-  title: "How I take a design from UX to implement code from UI",
+  title: "How I take a design from research to handoff",
   hint: "Pull a card. The line holds on.",
   steps: [
     { title: "Understand the people", text: "I start with the people and the business goal. Interviews, competitor audits and journey maps turn guesses into a clear problem to solve." },
