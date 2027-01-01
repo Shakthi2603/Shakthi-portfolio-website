@@ -58,13 +58,13 @@ export const wall = {
 // The text fills in as you scroll. Each tag lights up its own words in it.
 export const intro = {
   label: "A little about me",
-  text: "I started as a finance analyst with having 1+ year experience. Now I research & design websites and digital products like CRM & SAAS, from user interviews to tested prototypes. I enjoy turning complex ideas into simple, practical experiences that work well for users and businesses and I'm learning to build them in React.",
+  text: "I started as a finance analyst with having 1+ year experience. Now I research & design websites and digital products like CRM & SAAS, from user interviews to interactive prototypes. I enjoy turning complex ideas into simple, practical experiences that work well for users and businesses and I'm learning to build them in React.",
   tags: [
     { icon: "search", label: "User research", words: "user interviews" },
     { icon: "layout", label: "UX/UI design", words: "research & design websites and digital products" },
     { icon: "chart", label: "Analysis", words: "finance analyst" },
     { icon: "play", label: "Prototyping", words: "prototypes" },
-    { icon: "check", label: "Usability testing", words: "tested" },
+    { icon: "tap", label: "Interaction design", words: "interactive" },
     { icon: "code", label: "Design to code", words: "build them in react" },
   ],
 };
@@ -75,7 +75,7 @@ export const process = {
   hint: "Pull a card. The line holds on.",
   steps: [
     { title: "Understand the people", text: "I start with the people and the business goal. Interviews, competitor audits and journey maps turn guesses into a clear problem to solve." },
-    { title: "Design and test", text: "User flows and wireframes grow into high-fidelity screens. I put prototypes in front of real users early, then improve them." },
+    { title: "Design and refine", text: "User flows and wireframes grow into high-fidelity screens and prototypes. Clients review them, and I improve them from that feedback." },
     { title: "Build with developers", text: "I work closely with developers, and I convert my design to code, so the design reaches production intact." },
   ],
 };
@@ -108,15 +108,15 @@ export const about = {
   titleSoft: "to UX/UI Developer",
   paragraphs: [
     "My professional journey began at Eaton, where I spent 1+ year as a Finance Analyst, managing SAP order data and collaborating with procurement and logistics teams. That experience shaped my analytical thinking, problem-solving abilities, and understanding of how well-structured processes make a difference.",
-    "Now working in a startup environment, where I lead on end-to-end design of web and mobile applications, CRM systems & SAAS product of user research, journey mapping, wireframes, interface design, prototypes and usability testing. I also collaborate closely with developers to translate design concepts into functional digital products.",
+    "Now working in a startup environment, where I lead on end-to-end design of web and mobile applications, CRM systems & SAAS product of user research, journey mapping, wireframes, interface design and prototypes. I also collaborate closely with developers to translate design concepts into functional digital products.",
     "Beyond design, I'm actively expanding my technical expertise in JavaScript, TypeScript, and React to bridge the gap between design and development. I believe great digital products are not just visually appealing but also intuitive, accessible, and technically well-crafted. I'm driven by curiosity, continuous learning, and a passion for solving real-world problems.",
     "I'm looking to grow as a UX Engineer, contributing to innovative products where design, technology, and human experiences come together.",
   ],
   journeyHint: "Open a row to read more.",
   journey: [
-    { title: "UX/UI Developer", org: "Clarozul Next-Gen Infotech", when: "Apr 2026 – Present", text: "I lead the end-to-end UX process on a flagship academic software CRM product, from research to interface design, prototyping and usability testing, and keep improving it from real user feedback." },
+    { title: "UX/UI Developer", org: "Clarozul Next-Gen Infotech", when: "Apr 2026 – Present", text: "I lead the end-to-end UX process on a flagship academic software CRM product, from research to interface design, prototyping and developer handoff, and keep improving it from client feedback." },
     { title: "Finance Analyst", org: "Eaton Power Quality", when: "Sept 2024 – Oct 2025", text: "I ran the full customer report lifecycle in SAP SD, and worked with procurement and logistics to tighten inventory tracking and cut order delays." },
-    { title: "UX/UI Design Bootcamp", org: "GUVI, IIT Madras incubated", when: "June 2024 – Oct 2024", text: "I learned the full design workflow, from research and wireframes to tested prototypes." },
+    { title: "UX/UI Design Bootcamp", org: "GUVI, IIT Madras incubated", when: "June 2024 – Oct 2024", text: "I learned the full design workflow, from research and wireframes to interactive prototypes." },
     { title: "B.Tech, Electronics and Communication", org: "Sri Manakula Vinayagar Engineering College", when: "Sept 2020 – May 2024", text: "My engineering degree, Puducherry." },
   ],
 };
@@ -142,7 +142,7 @@ export const skills = {
     { kind: "notes", title: "Discover", line: "Find out what people need and why.", skills: ["User research", "User interviews", "Competitive analysis", "PRD"], tools: ["Claude", "MS Word"] },
     { kind: "flow", icons: ["person", "journey", "frames", "flow"], title: "Define", line: "Turn findings into a clear problem.", skills: ["User personas", "Journey mapping", "Storyboards", "User flows"], tools: ["FigJam"] },
     { kind: "make", icons: ["wire", "layers", "drop", "type", "phone", "parts", "check"], title: "Design", line: "Shape screens that feel obvious.", skills: ["Low & high-fidelity wireframes", "Visual design", "Colour psychology", "Typography", "Mockups", "Design systems", "UI/UX principles"], tools: ["Figma", "Mobbin", "Claude"] },
-    { kind: "proto", icons: ["play", "tap", "person"], title: "Prototype & test", line: "Put it in people's hands early.", skills: ["Interactive prototypes", "Interaction design", "Usability testing"], tools: ["Figma"] },
+    { kind: "proto", icons: ["play", "tap", "person"], title: "Prototype & refine", line: "Make it clickable, then improve it from feedback.", skills: ["Interactive prototypes", "Interaction design", "Client feedback"], tools: ["Figma"] },
     { kind: "code", title: "Build", line: "Ship it as a real, responsive page.", skills: ["Responsive design", "JavaScript", "TypeScript", "React"], tools: ["VS Code", "Figma", "Claude"] },
   ],
 };
@@ -165,9 +165,9 @@ export const faq = {
   card: "Have more questions. Let's Connect!",
   items: [
     { q: "What type of projects have you worked on?", a: "I work on websites, mobile apps, web applications, CRM systems, and SaaS products. My experience covers e-commerce, education, and other booking experiences." },
-    { q: "Do you design, or do you build too?", a: "Both, with design first. I take a product from research to a tested prototype, and convert design to development. And also, I'm learning JavaScript, TypeScript and React to implement." },
+    { q: "Do you design, or do you build too?", a: "Both, with design first. I take a product from research to an interactive prototype, and convert design to development. And also, I'm learning JavaScript, TypeScript and React to implement." },
     { q: "Do you handle UX as well as UI design?", a: "Yes. My process includes understanding requirements, competitor analysis, user flows, wireframes, interface design, prototyping, and design refinement." },
-    { q: "How do you work with developers?", a: "I have experience working with development team to turn the screens into a working product and improve it from user feedback. My knowledge of HTML and CSS, also helps me understand implementation requirements." },
+    { q: "How do you work with developers?", a: "I have experience working with development team to turn the screens into a working product and improve it from client feedback. My knowledge of HTML and CSS, also helps me understand implementation requirements." },
     { q: "How do you use AI in your work?", a: "I integrate with Claude, so designs reach working code faster. I also completed Google AI Essentials in 2026." },
     { q: "Why did you move from Finance Analyst to UX/UI ?", a: "At Eaton, I saw how much a well-structured process helps client to do their business goals. Design lets me build that clarity into the products themselves." },
     { q: "Are you available for freelance projects and full-time opportunities?", a: "Yes. I'm open to freelance collaborations, interesting design projects, and full-time UI/UX Developer opportunities." },

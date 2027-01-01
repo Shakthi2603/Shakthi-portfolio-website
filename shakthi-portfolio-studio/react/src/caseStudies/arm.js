@@ -45,7 +45,7 @@ const arm = {
   titleAccent: "One academic platform for the whole institute",
   lede: "A full academic platform that takes an institute & school from the first enquiry to the final result. I design it at Clarozul for the people who run it, teach in it and study in it.",
   meta: [
-    { label: "Role", value: "UX/UI Developer: research, user flows, UI design, prototyping, usability testing" },
+    { label: "Role", value: "UX/UI Developer: research, user flows, UI design, prototyping, developer handoff" },
     { label: "Category", value: "Education CRM and learning management" },
     { label: "Tools", value: "Figma" },
   ],
@@ -69,7 +69,7 @@ const arm = {
     },
     {
       title: "What I owned",
-      text: "I lead the UX, from understanding how the business works to interface design, prototypes, usability testing and the improvements that follow. That covers the web portals for owners, teachers and students, and the phone screens that go with them.",
+      text: "I lead the UX, from understanding how the business works to interface design, prototypes and the improvements that follow client feedback. That covers the web portals for owners, teachers and students, and the phone screens that go with them.",
     },
     {
       title: "What shaped the design",
