@@ -110,7 +110,7 @@ export const about = {
     "My professional journey began at Eaton, where I gained 1+ year of experience, first as a Graduate Engineer Trainee and then as a Finance Analyst, managing SAP order data and collaborating with procurement and logistics teams. That experience shaped my analytical thinking, problem-solving abilities, and understanding of how well-structured processes make a difference.",
     "I now work at a startup as the company's only UX/UI designer, covering user research, journey mapping, wireframes, interface design and prototypes for web and mobile products. I also collaborate closely with developers to translate design concepts into functional digital products.",
     "Beyond design, I'm actively expanding my technical expertise in JavaScript, TypeScript, and React to bridge the gap between design and development. I believe great digital products are not just visually appealing but also intuitive, accessible, and technically well-crafted. I'm driven by curiosity, continuous learning, and a passion for solving real-world problems.",
-    "I'm looking to grow as a UX Engineer, contributing to innovative products where design, technology, and human experiences come together.",
+    "I'm looking to grow as a Product Designer, contributing to innovative products where design, technology, and human experiences come together.",
   ],
   journeyHint: "Open a row to read more.",
   journey: [
