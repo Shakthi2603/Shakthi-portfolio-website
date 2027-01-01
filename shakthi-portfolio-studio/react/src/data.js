@@ -58,7 +58,7 @@ export const wall = {
 // The text fills in as you scroll. Each tag lights up its own words in it.
 export const intro = {
   label: "A little about me",
-  text: "I started at Eaton, where I spent 14 months working in SAP. Now I research & design websites and digital products like CRM & SAAS, from user interviews to interactive prototypes. I enjoy turning complex ideas into simple, practical experiences that work well for users and businesses and I'm learning to build them in React.",
+  text: "I started at Eaton, where I gained 1+ year of experience working in SAP. Now I research & design websites and digital products like CRM & SAAS, from user interviews to interactive prototypes. I enjoy turning complex ideas into simple, practical experiences that work well for users and businesses and I'm learning to build them in React.",
   tags: [
     { icon: "search", label: "User research", words: "user interviews" },
     { icon: "layout", label: "UX/UI design", words: "research & design websites and digital products" },
@@ -107,10 +107,10 @@ export const about = {
   title: "From Finance Analyst",
   titleSoft: "to UX/UI Designer",
   paragraphs: [
-    "My professional journey began at Eaton, where I spent 14 months, first as a Graduate Engineer Trainee and then as a Finance Analyst, managing SAP order data and collaborating with procurement and logistics teams. That experience shaped my analytical thinking, problem-solving abilities, and understanding of how well-structured processes make a difference.",
+    "My professional journey began at Eaton, where I gained 1+ year of experience, first as a Graduate Engineer Trainee and then as a Finance Analyst, managing SAP order data and collaborating with procurement and logistics teams. That experience shaped my analytical thinking, problem-solving abilities, and understanding of how well-structured processes make a difference.",
     "I now work at a startup as the company's only UX/UI designer, covering user research, journey mapping, wireframes, interface design and prototypes for web and mobile products. I also collaborate closely with developers to translate design concepts into functional digital products.",
     "Beyond design, I'm actively expanding my technical expertise in JavaScript, TypeScript, and React to bridge the gap between design and development. I believe great digital products are not just visually appealing but also intuitive, accessible, and technically well-crafted. I'm driven by curiosity, continuous learning, and a passion for solving real-world problems.",
-    "I'm looking to grow as a UX/UI Designer, contributing to innovative products where design, technology, and human experiences come together.",
+    "I'm looking to grow as a UX Engineer, contributing to innovative products where design, technology, and human experiences come together.",
   ],
   journeyHint: "Open a row to read more.",
   journey: [
