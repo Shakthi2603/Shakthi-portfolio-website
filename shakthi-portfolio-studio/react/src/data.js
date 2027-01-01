@@ -128,6 +128,7 @@ export const toolbox = {
   "Claude": { icon: "claude" },
   "FigJam": { short: "FJ", bg: "#2b1f12", fg: "#ffc531" },
   "Figma": { icon: "figma" },
+  "Mobbin": { short: "M", bg: "#0a0a0a", fg: "#ffffff" },
   "VS Code": { icon: "vscode" },
 };
 export const skills = {
@@ -140,7 +141,7 @@ export const skills = {
   stages: [
     { kind: "notes", title: "Discover", line: "Find out what people need and why.", skills: ["User interviews", "Competitive analysis", "UX audit", "Empathy mapping"], tools: ["FigJam", "Claude"] },
     { kind: "flow", icons: ["person", "journey", "frames", "flow"], title: "Define", line: "Turn findings into a clear problem.", skills: ["Personas", "Journey mapping", "Information architecture", "User flows"], tools: ["FigJam"] },
-    { kind: "make", icons: ["wire", "layers", "drop", "type", "layout", "parts", "check"], title: "Design", line: "Shape screens that feel obvious.", skills: ["Wireframes", "High-fidelity UI", "Colour", "Typography", "Layout & visual hierarchy", "Design systems", "Accessibility (WCAG)"], tools: ["Figma", "Claude"] },
+    { kind: "make", icons: ["wire", "layers", "drop", "type", "layout", "parts", "check"], title: "Design", line: "Shape screens that feel obvious.", skills: ["Wireframes", "High-fidelity UI", "Colour", "Typography", "Layout & visual hierarchy", "Design systems", "Accessibility (WCAG)"], tools: ["Figma", "Mobbin", "Claude"] },
     { kind: "proto", icons: ["play", "tap", "person"], title: "Prototype & refine", line: "Make it clickable, then improve it from feedback.", skills: ["Interactive prototypes", "Interaction design", "Client feedback"], tools: ["Figma"] },
     { kind: "code", title: "Build", line: "Ship it as a real, responsive page.", skills: ["Responsive design", "HTML & CSS", "JavaScript (basic)", "React (basic)"], tools: ["VS Code", "Figma", "Claude"] },
   ],
