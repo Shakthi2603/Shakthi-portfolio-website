@@ -22,7 +22,7 @@ export default function App() {
 
   // a new page starts at its top; coming home lands on the right section
   useEffect(() => {
-    document.title = cs ? `${cs.title} | Shakthi M` : "Shakthi M, UX/UI Developer";
+    document.title = cs ? `${cs.title} | Shakthi M` : "Shakthi M, UX/UI Designer";
     const target = !cs && hash.length > 1 && document.getElementById(hash.slice(1));
     if (target) target.scrollIntoView({ behavior: "instant" });
     else if (cs) window.scrollTo({ top: 0, behavior: "instant" });

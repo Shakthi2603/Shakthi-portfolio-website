@@ -154,7 +154,7 @@ export function About() {
             </span>
             <span className="s-photo__say">{hero.greeting}</span>
           </button>
-          <div className="s-about__who"><Socials /><p><b>{profile.name}</b>UX/UI Developer</p></div>
+          <div className="s-about__who"><Socials /><p><b>{profile.name}</b>UX/UI Designer</p></div>
         </div>
         <div className="s-about__main">
           <svg className="s-face" data-face viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" /><path d="M15 29c4 7 14 7 18 0" /><g><circle cx="18" cy="20" r="2.4" /><circle cx="30" cy="20" r="2.4" /></g></svg>

@@ -23,15 +23,15 @@ export const nav = [
 
 // The headline is built from words (soft: true makes them grey) and moving picture chips.
 export const hero = {
-  status: "UX/UI Developer at Clarozul",
+  status: "UX/UI Designer at Clarozul",
   headline: [
     [{ text: "Every design" }],
     [{ text: "starts with", soft: true }, { chip: "tools" }],
     [{ text: "EMPATHIZE." }],
   ],
   greeting: "Hi, I'm Shakthi",
-  tools: ["Figma", "FigJam", "Claude", "Framer", "React"],
-  text: "I'm Shakthi, a UX/UI Developer with experience designing web & mobile applications and digital products. I turn complex requirements into simple, easy-to-use experiences.",
+  tools: ["Figma", "FigJam", "Claude", "VS Code", "React"],
+  text: "I'm Shakthi, a UX/UI Designer with experience designing web & mobile applications and digital products. I turn complex requirements into simple, easy-to-use experiences.",
 };
 
 // The moving wall of screens: two rows that travel in opposite directions, eight screens from each project.
@@ -104,19 +104,19 @@ export const work = {
 
 export const about = {
   label: "About me",
-  title: "From finance Analyst",
-  titleSoft: "to UX/UI Developer",
+  title: "From Finance Analyst",
+  titleSoft: "to UX/UI Designer",
   paragraphs: [
     "My professional journey began at Eaton, where I spent 14 months, first as a Graduate Engineer Trainee and then as a Finance Analyst, managing SAP order data and collaborating with procurement and logistics teams. That experience shaped my analytical thinking, problem-solving abilities, and understanding of how well-structured processes make a difference.",
-    "Now working in a startup environment, where I lead on end-to-end design of web and mobile applications, CRM systems & SAAS product of user research, journey mapping, wireframes, interface design and prototypes. I also collaborate closely with developers to translate design concepts into functional digital products.",
+    "I now work at a startup as the company's only UX/UI designer, covering user research, journey mapping, wireframes, interface design and prototypes for web and mobile products. I also collaborate closely with developers to translate design concepts into functional digital products.",
     "Beyond design, I'm actively expanding my technical expertise in JavaScript, TypeScript, and React to bridge the gap between design and development. I believe great digital products are not just visually appealing but also intuitive, accessible, and technically well-crafted. I'm driven by curiosity, continuous learning, and a passion for solving real-world problems.",
-    "I'm looking to grow as a UX Engineer, contributing to innovative products where design, technology, and human experiences come together.",
+    "I'm looking to grow as a UX/UI Designer, contributing to innovative products where design, technology, and human experiences come together.",
   ],
   journeyHint: "Open a row to read more.",
   journey: [
-    { title: "UX/UI Developer", org: "Clarozul Next-Gen Infotech", when: "Apr 2026 – Present", text: "I lead the end-to-end UX process on a flagship academic software CRM product, from research to interface design, prototyping and developer handoff, and keep improving it from client feedback." },
-    { title: "Finance Analyst", org: "Eaton Power Quality", when: "Sept 2025 – Oct 2025", text: "I moved into this full-time role after my apprenticeship at Eaton." },
-    { title: "Graduate Engineer Trainee", org: "Eaton Power Quality", when: "Sept 2024 – Aug 2025", text: "Across both Eaton roles, I managed customer reports in SAP SD, and worked with procurement and logistics on inventory tracking and on-time delivery." },
+    { title: "UX/UI Designer", org: "Clarozul Next-Gen Infotech", when: "Apr 2026 – Present", text: "I research, design and prototype ARM, an education platform live on Google Play, as the company's only UX/UI designer. I have designed 53 role-based Figma screens, refined with client feedback from 50+ people at schools and institutes." },
+    { title: "Finance Analyst", org: "Eaton Power Quality", when: "Sept 2025 – Oct 2025", text: "I prepared finance and stock check reports using Excel and SAP's Sales and Distribution module, and worked with procurement and logistics teams on inventory tracking and on-time delivery." },
+    { title: "Graduate Engineer Trainee", org: "Eaton Power Quality", when: "Sept 2024 – Aug 2025", text: "I processed quotations, purchase orders and delivery documents in SAP's Sales and Distribution module, managed customer reports and documented processes to operations standards." },
     { title: "UX/UI Design Bootcamp", org: "GUVI, IIT Madras incubated", when: "June 2024 – Oct 2024", text: "I learned the full design workflow, from research and wireframes to interactive prototypes." },
     { title: "B.Tech, Electronics and Communication", org: "Sri Manakula Vinayagar Engineering College", when: "Sept 2020 – May 2024", text: "My engineering degree, Puducherry." },
   ],
@@ -126,10 +126,8 @@ export const about = {
 // `icon` is a file in public/assets/tools; a tool without one shows its letters.
 export const toolbox = {
   "Claude": { icon: "claude" },
-  "MS Word": { icon: "word" },
   "FigJam": { short: "FJ", bg: "#2b1f12", fg: "#ffc531" },
   "Figma": { icon: "figma" },
-  "Mobbin": { short: "M", bg: "#0a0a0a", fg: "#ffffff" },
   "VS Code": { icon: "vscode" },
 };
 export const skills = {
@@ -140,11 +138,11 @@ export const skills = {
   cursor: "Shakthi",
   // `icons` go beside the skills, in the same order (see Icon.jsx)
   stages: [
-    { kind: "notes", title: "Discover", line: "Find out what people need and why.", skills: ["User research", "User interviews", "Competitive analysis", "PRD"], tools: ["Claude", "MS Word"] },
-    { kind: "flow", icons: ["person", "journey", "frames", "flow"], title: "Define", line: "Turn findings into a clear problem.", skills: ["User personas", "Journey mapping", "Storyboards", "User flows"], tools: ["FigJam"] },
-    { kind: "make", icons: ["wire", "layers", "drop", "type", "phone", "parts", "check"], title: "Design", line: "Shape screens that feel obvious.", skills: ["Low & high-fidelity wireframes", "Visual design", "Colour psychology", "Typography", "Mockups", "Design systems", "UI/UX principles"], tools: ["Figma", "Mobbin", "Claude"] },
+    { kind: "notes", title: "Discover", line: "Find out what people need and why.", skills: ["User interviews", "Competitive analysis", "UX audit", "Empathy mapping"], tools: ["FigJam", "Claude"] },
+    { kind: "flow", icons: ["person", "journey", "frames", "flow"], title: "Define", line: "Turn findings into a clear problem.", skills: ["Personas", "Journey mapping", "Information architecture", "User flows"], tools: ["FigJam"] },
+    { kind: "make", icons: ["wire", "layers", "drop", "type", "layout", "parts", "check"], title: "Design", line: "Shape screens that feel obvious.", skills: ["Wireframes", "High-fidelity UI", "Colour", "Typography", "Layout & visual hierarchy", "Design systems", "Accessibility (WCAG)"], tools: ["Figma", "Claude"] },
     { kind: "proto", icons: ["play", "tap", "person"], title: "Prototype & refine", line: "Make it clickable, then improve it from feedback.", skills: ["Interactive prototypes", "Interaction design", "Client feedback"], tools: ["Figma"] },
-    { kind: "code", title: "Build", line: "Ship it as a real, responsive page.", skills: ["Responsive design", "JavaScript", "TypeScript", "React"], tools: ["VS Code", "Figma", "Claude"] },
+    { kind: "code", title: "Build", line: "Ship it as a real, responsive page.", skills: ["Responsive design", "HTML & CSS", "JavaScript (basic)", "React (basic)"], tools: ["VS Code", "Figma", "Claude"] },
   ],
 };
 
@@ -171,7 +169,7 @@ export const faq = {
     { q: "How do you work with developers?", a: "I have experience working with development team to turn the screens into a working product and improve it from client feedback. My knowledge of HTML and CSS, also helps me understand implementation requirements." },
     { q: "How do you use AI in your work?", a: "I integrate with Claude, so designs reach working code faster. I also completed Google AI Essentials in 2026." },
     { q: "Why did you move from Finance Analyst to UX/UI ?", a: "At Eaton, I saw how much a well-structured process helps client to do their business goals. Design lets me build that clarity into the products themselves." },
-    { q: "Are you available for freelance projects and full-time opportunities?", a: "Yes. I'm open to freelance collaborations, interesting design projects, and full-time UI/UX Developer opportunities." },
+    { q: "Are you available for freelance projects and full-time opportunities?", a: "Yes. I'm open to freelance collaborations, interesting design projects, and full-time UX/UI Designer opportunities." },
   ],
 };
 
@@ -179,6 +177,6 @@ export const contact = {
   label: "Let's build something people love",
   title: "Let's",
   titleSoft: "Connect",
-  text: "Looking for a UX/UI Developer or a product designer, or simply want to say hello? My inbox is open.",
+  text: "Looking for a UX/UI Designer or a product designer, or simply want to say hello? My inbox is open.",
   button: "Say hello",
 };
