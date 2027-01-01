@@ -23,7 +23,7 @@ export const nav = [
 
 // The headline is built from words (soft: true makes them grey) and moving picture chips.
 export const hero = {
-  status: "UX/UI Developer, 1+ year experience",
+  status: "UX/UI Developer at Clarozul",
   headline: [
     [{ text: "Every design" }],
     [{ text: "starts with", soft: true }, { chip: "tools" }],
@@ -58,11 +58,11 @@ export const wall = {
 // The text fills in as you scroll. Each tag lights up its own words in it.
 export const intro = {
   label: "A little about me",
-  text: "I started as a finance analyst with having 1+ year experience. Now I research & design websites and digital products like CRM & SAAS, from user interviews to interactive prototypes. I enjoy turning complex ideas into simple, practical experiences that work well for users and businesses and I'm learning to build them in React.",
+  text: "I started at Eaton, where I spent 14 months working in SAP. Now I research & design websites and digital products like CRM & SAAS, from user interviews to interactive prototypes. I enjoy turning complex ideas into simple, practical experiences that work well for users and businesses and I'm learning to build them in React.",
   tags: [
     { icon: "search", label: "User research", words: "user interviews" },
     { icon: "layout", label: "UX/UI design", words: "research & design websites and digital products" },
-    { icon: "chart", label: "Analysis", words: "finance analyst" },
+    { icon: "chart", label: "Analysis", words: "working in sap" },
     { icon: "play", label: "Prototyping", words: "prototypes" },
     { icon: "tap", label: "Interaction design", words: "interactive" },
     { icon: "code", label: "Design to code", words: "build them in react" },
@@ -76,13 +76,13 @@ export const process = {
   steps: [
     { title: "Understand the people", text: "I start with the people and the business goal. Interviews, competitor audits and journey maps turn guesses into a clear problem to solve." },
     { title: "Design and refine", text: "User flows and wireframes grow into high-fidelity screens and prototypes. Clients review them, and I improve them from that feedback." },
-    { title: "Build with developers", text: "I work closely with developers, and I convert my design to code, so the design reaches production intact." },
+    { title: "Build with developers", text: "I hand my designs to developers and work closely with them until the product is built." },
   ],
 };
 
 export const beliefs = [
   { text: "Great digital products are not just visually appealing but also intuitive, accessible, and technically well-crafted.", about: "What I believe" },
-  { text: "Finance Analyst role taught me how well-structured processes make a difference. I design & develop with the same care.", about: "What my first job gave me" },
+  { text: "Working at Eaton taught me how well-structured processes make a difference. I design & develop with the same care.", about: "What my first job gave me" },
 ];
 
 // `case` opens a case study on this site; `link` goes to another site.
@@ -107,7 +107,7 @@ export const about = {
   title: "From finance Analyst",
   titleSoft: "to UX/UI Developer",
   paragraphs: [
-    "My professional journey began at Eaton, where I spent 1+ year as a Finance Analyst, managing SAP order data and collaborating with procurement and logistics teams. That experience shaped my analytical thinking, problem-solving abilities, and understanding of how well-structured processes make a difference.",
+    "My professional journey began at Eaton, where I spent 14 months, first as a Graduate Engineer Trainee and then as a Finance Analyst, managing SAP order data and collaborating with procurement and logistics teams. That experience shaped my analytical thinking, problem-solving abilities, and understanding of how well-structured processes make a difference.",
     "Now working in a startup environment, where I lead on end-to-end design of web and mobile applications, CRM systems & SAAS product of user research, journey mapping, wireframes, interface design and prototypes. I also collaborate closely with developers to translate design concepts into functional digital products.",
     "Beyond design, I'm actively expanding my technical expertise in JavaScript, TypeScript, and React to bridge the gap between design and development. I believe great digital products are not just visually appealing but also intuitive, accessible, and technically well-crafted. I'm driven by curiosity, continuous learning, and a passion for solving real-world problems.",
     "I'm looking to grow as a UX Engineer, contributing to innovative products where design, technology, and human experiences come together.",
@@ -115,7 +115,8 @@ export const about = {
   journeyHint: "Open a row to read more.",
   journey: [
     { title: "UX/UI Developer", org: "Clarozul Next-Gen Infotech", when: "Apr 2026 – Present", text: "I lead the end-to-end UX process on a flagship academic software CRM product, from research to interface design, prototyping and developer handoff, and keep improving it from client feedback." },
-    { title: "Finance Analyst", org: "Eaton Power Quality", when: "Sept 2024 – Oct 2025", text: "I ran the full customer report lifecycle in SAP SD, and worked with procurement and logistics to tighten inventory tracking and cut order delays." },
+    { title: "Finance Analyst", org: "Eaton Power Quality", when: "Sept 2025 – Oct 2025", text: "I moved into this full-time role after my apprenticeship at Eaton." },
+    { title: "Graduate Engineer Trainee", org: "Eaton Power Quality", when: "Sept 2024 – Aug 2025", text: "Across both Eaton roles, I managed customer reports in SAP SD, and worked with procurement and logistics on inventory tracking and on-time delivery." },
     { title: "UX/UI Design Bootcamp", org: "GUVI, IIT Madras incubated", when: "June 2024 – Oct 2024", text: "I learned the full design workflow, from research and wireframes to interactive prototypes." },
     { title: "B.Tech, Electronics and Communication", org: "Sri Manakula Vinayagar Engineering College", when: "Sept 2020 – May 2024", text: "My engineering degree, Puducherry." },
   ],
@@ -165,7 +166,7 @@ export const faq = {
   card: "Have more questions. Let's Connect!",
   items: [
     { q: "What type of projects have you worked on?", a: "I work on websites, mobile apps, web applications, CRM systems, and SaaS products. My experience covers e-commerce, education, and other booking experiences." },
-    { q: "Do you design, or do you build too?", a: "Both, with design first. I take a product from research to an interactive prototype, and convert design to development. And also, I'm learning JavaScript, TypeScript and React to implement." },
+    { q: "Do you design, or do you build too?", a: "Design first. I take a product from research to an interactive prototype, then hand it to developers to build. I'm also learning JavaScript, TypeScript and React." },
     { q: "Do you handle UX as well as UI design?", a: "Yes. My process includes understanding requirements, competitor analysis, user flows, wireframes, interface design, prototyping, and design refinement." },
     { q: "How do you work with developers?", a: "I have experience working with development team to turn the screens into a working product and improve it from client feedback. My knowledge of HTML and CSS, also helps me understand implementation requirements." },
     { q: "How do you use AI in your work?", a: "I integrate with Claude, so designs reach working code faster. I also completed Google AI Essentials in 2026." },
